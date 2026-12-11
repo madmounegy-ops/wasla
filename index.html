@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>wasla — chat and sell</title>
+<style>
+:root{--navy:#071A33;--gold:#F6C20E}
+*{box-sizing:border-box}
+body{margin:0;background:var(--navy);color:#EEF2F8;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Arabic",Tahoma,Arial,sans-serif;overflow-wrap:break-word}
+main,header,footer{max-width:760px;margin:0 auto;padding:20px}
+.logo{width:180px;height:auto;display:block;direction:ltr}
+a{color:var(--gold)}
+h1,h2,h3{line-height:1.35}
+h1{font-size:1.7rem;margin:.6em 0}
+h2{font-size:1.25rem;color:var(--gold);margin-top:2em}
+h3{font-size:1.05rem;margin-bottom:.3em}
+ul{padding-inline-start:1.3em}
+li{margin:.35em 0}
+.box{border:1px solid var(--gold);border-radius:12px;padding:4px 18px;margin:1.2em 0;background:#0E2647}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #2B4369;padding:8px;text-align:start;vertical-align:top}
+section[dir=rtl]{border-top:3px solid var(--gold);margin-top:3em}
+.top{border-top:0!important;margin-top:0!important}
+footer{border-top:1px solid #2B4369;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><svg class="logo" role="img" aria-label="wasla" xmlns="http://www.w3.org/2000/svg" viewBox="20.0 80.0 1200.0 352.0">
+<path fill="#FFFFFF" d="M306.00 256.00C306.00 316.75 256.75 366.00 196.00 366.00C135.25 366.00 86.00 316.75 86.00 256.00C86.00 195.25 135.25 146.00 196.00 146.00C256.75 146.00 306.00 195.25 306.00 256.00ZM346.00 256.00C346.00 173.16 278.84 106.00 196.00 106.00C113.16 106.00 46.00 173.16 46.00 256.00C46.00 338.84 113.16 406.00 196.00 406.00C278.84 406.00 346.00 338.84 346.00 256.00Z"/>
+<path fill="#FFFFFF" d="M426.00 256.00C426.00 316.75 376.75 366.00 316.00 366.00C255.25 366.00 206.00 316.75 206.00 256.00C206.00 195.25 255.25 146.00 316.00 146.00C376.75 146.00 426.00 195.25 426.00 256.00ZM466.00 256.00C466.00 173.16 398.84 106.00 316.00 106.00C233.16 106.00 166.00 173.16 166.00 256.00C166.00 338.84 233.16 406.00 316.00 406.00C398.84 406.00 466.00 338.84 466.00 256.00Z"/>
+<path fill="#F6C20E" d="M256.00 140.67C319.69 173.81 344.46 252.31 311.33 316.00C299.00 339.69 279.69 359.00 256.00 371.33L256.00 371.33C192.31 338.19 167.54 259.69 200.67 196.00C213.00 172.31 232.31 153.00 256.00 140.67Z"/>
+<path fill="#FFFFFF" d="M658.44 322.00L640.90 240.58L623.16 322.00L592.81 322.00L561.44 210.23L592.81 210.23L610.24 290.42L626.34 210.23L655.98 210.23L673.00 290.73L690.43 210.23L720.88 210.23L688.48 322.00Z"/>
+<path fill="#FFFFFF" d="M733.19 222.33Q744.77 207.57 772.97 207.57Q791.33 207.57 805.58 214.85Q819.83 222.13 819.83 242.33L819.83 293.60Q819.83 298.93 820.04 306.52Q820.34 312.26 821.78 314.31Q823.22 316.36 826.09 317.69L826.09 322.00L794.30 322.00Q792.97 318.62 792.45 315.64Q791.94 312.67 791.63 308.88Q785.58 315.44 777.69 320.05Q768.25 325.49 756.36 325.49Q741.18 325.49 731.29 316.82Q721.39 308.16 721.39 292.26Q721.39 271.65 737.29 262.42Q746.00 257.40 762.92 255.25L772.87 254.02Q780.97 252.99 784.46 251.45Q790.71 248.79 790.71 243.15Q790.71 236.28 785.94 233.66Q781.17 231.05 771.95 231.05Q761.59 231.05 757.28 236.17Q754.21 239.97 753.18 246.43L724.98 246.43Q725.91 231.77 733.19 222.33ZM754.92 300.88Q759.03 304.26 764.97 304.26Q774.41 304.26 782.35 298.72Q790.30 293.19 790.61 278.52L790.61 267.65Q787.84 269.40 785.02 270.47Q782.20 271.55 777.28 272.47L770.72 273.70Q761.49 275.34 757.49 277.70Q750.72 281.70 750.72 290.11Q750.72 297.60 754.92 300.88Z"/>
+<path fill="#FFFFFF" d="M914.78 215.36Q927.91 223.77 929.85 244.28L900.63 244.28Q900.02 238.64 897.45 235.35Q892.63 229.41 881.05 229.41Q871.51 229.41 867.46 232.38Q863.41 235.35 863.41 239.35Q863.41 244.38 867.72 246.63Q872.02 248.99 898.17 254.73Q915.60 258.84 924.32 267.14Q932.93 275.55 932.93 288.16Q932.93 304.77 920.57 315.28Q908.22 325.79 882.38 325.79Q856.03 325.79 843.47 314.67Q830.90 303.54 830.90 286.32L860.54 286.32Q861.46 294.11 864.54 297.39Q869.97 303.24 884.63 303.24Q893.25 303.24 898.32 300.67Q903.40 298.11 903.40 292.98Q903.40 288.06 899.30 285.50Q895.20 282.93 868.84 276.68Q849.87 271.96 842.08 264.89Q834.29 257.91 834.29 244.79Q834.29 229.30 846.44 218.18Q858.59 207.05 880.64 207.05Q901.55 207.05 914.78 215.36Z"/>
+<path fill="#FFFFFF" d="M947.18 170.86L976.41 170.86L976.41 322.00L947.18 322.00Z"/>
+<path fill="#FFFFFF" d="M1001.12 222.33Q1012.70 207.57 1040.90 207.57Q1059.25 207.57 1073.51 214.85Q1087.76 222.13 1087.76 242.33L1087.76 293.60Q1087.76 298.93 1087.97 306.52Q1088.27 312.26 1089.71 314.31Q1091.14 316.36 1094.02 317.69L1094.02 322.00L1062.23 322.00Q1060.90 318.62 1060.38 315.64Q1059.87 312.67 1059.56 308.88Q1053.51 315.44 1045.62 320.05Q1036.18 325.49 1024.29 325.49Q1009.11 325.49 999.22 316.82Q989.32 308.16 989.32 292.26Q989.32 271.65 1005.22 262.42Q1013.93 257.40 1030.85 255.25L1040.80 254.02Q1048.90 252.99 1052.38 251.45Q1058.64 248.79 1058.64 243.15Q1058.64 236.28 1053.87 233.66Q1049.10 231.05 1039.88 231.05Q1029.52 231.05 1025.21 236.17Q1022.14 239.97 1021.11 246.43L992.91 246.43Q993.83 231.77 1001.12 222.33ZM1022.85 300.88Q1026.96 304.26 1032.90 304.26Q1042.34 304.26 1050.28 298.72Q1058.23 293.19 1058.54 278.52L1058.54 267.65Q1055.77 269.40 1052.95 270.47Q1050.13 271.55 1045.21 272.47L1038.64 273.70Q1029.42 275.34 1025.42 277.70Q1018.65 281.70 1018.65 290.11Q1018.65 297.60 1022.85 300.88Z"/>
+<path fill="#F6C20E" d="M1105.19 291.44L1136.26 291.44L1136.26 322.00L1105.19 322.00Z"/>
+</svg></header>
+<main>
+
+<section lang="en" class="top">
+<h1>wasla: chat and sell in one place</h1>
+<p>wasla is a mobile app for chatting with people and showing what you sell.</p>
+<ul>
+<li><b>Chat:</b> text, photos, files, audio, voice messages, your location or a contact card. Video files are not supported.</li>
+<li><b>Calls:</b> the call button opens your phone’s own calling app (or FaceTime on iPhone).</li>
+<li><b>Stores:</b> create a store with products, photos, prices, opening hours and delivery areas, and browse other people’s stores. Ordering inside the app is not available yet, so message the store to order. A cart appears only on demo sample stores: a sample order is not sent to anyone and takes no payment.</li>
+<li><b>Safety:</b> you can block a person so their new messages do not reach you, and report them to us from the chat.</li>
+<li><b>Payments:</b> wasla does not process or verify payments. A store may show its own payment link or Vodafone Cash number, and you pay the store directly.</li>
+</ul>
+<div class="box">
+<h3>Sign in with Google</h3>
+<p>If you choose it, wasla receives your name, email address, profile picture and Google account ID. They are stored with your account. The ID and email are used to sign you in, and your name and email to create your account and pre-fill the sign-up form. The picture is not shown to other users. wasla does not ask for access to your Gmail, Google Drive, Google contacts or calendar.</p>
+</div>
+<p><a href="privacy.html">Read the Privacy Policy</a> (including <a href="privacy.html#delete">how to delete your account</a>).</p>
+<p>Questions: <a href="mailto:madmounegy@gmail.com"><bdi dir="ltr">madmounegy@gmail.com</bdi></a></p>
+</section>
+<section lang="ar" dir="rtl" id="ar">
+<h1>wasla: دردشة وبيع في مكان واحد</h1>
+<p>‏wasla تطبيق موبايل للدردشة مع الناس وعرض ما تبيعه.</p>
+<ul>
+<li><b>الدردشة:</b> نصوص وصور وملفات وصوتيات ورسائل صوتية وموقعك أو جهة اتصال. ملفات الفيديو غير مدعومة.</li>
+<li><b>المكالمات:</b> زر الاتصال يفتح تطبيق الاتصال في هاتفك (أو FaceTime على آيفون).</li>
+<li><b>المتاجر:</b> أنشئ متجرًا بمنتجات وصور وأسعار ومواعيد عمل وأماكن توصيل، وتصفح متاجر الآخرين. الطلب من داخل التطبيق غير متاح بعد، فراسل المتجر لتطلب. السلة تظهر فقط في متاجر العينة التجريبية: الطلب التجريبي لا يُرسل إلى أحد ولا يُدفع فيه شيء.</li>
+<li><b>الأمان:</b> يمكنك حظر شخص حتى لا تصلك رسائله الجديدة، والإبلاغ عنه لنا من المحادثة.</li>
+<li><b>الدفع:</b> ‏wasla لا تعالج المدفوعات ولا تتحقق منها. قد يعرض المتجر رابط دفع أو رقم فودافون كاش خاصًا به، وتدفع للمتجر مباشرة.</li>
+</ul>
+<div class="box">
+<h3>تسجيل الدخول بحساب Google</h3>
+<p>إذا اخترته، تستقبل wasla من Google اسمك وبريدك الإلكتروني وصورة حسابك ومعرّف حسابك، وتُخزن مع حسابك. يُستخدم المعرّف والبريد لتسجيل دخولك، والاسم والبريد لإنشاء حسابك وملء نموذج التسجيل مسبقًا. ولا تظهر الصورة للمستخدمين الآخرين. لا تطلب wasla الوصول إلى Gmail أو Google Drive أو جهات اتصال Google أو التقويم.</p>
+</div>
+<p><a href="privacy.html#ar">اقرأ سياسة الخصوصية</a> (وفيها <a href="privacy.html#delete-ar">طريقة حذف حسابك</a>).</p>
+<p>للاستفسار: <a href="mailto:madmounegy@gmail.com"><bdi dir="ltr">madmounegy@gmail.com</bdi></a></p>
+</section>
+
+</main>
+<footer>
+<p><a href="index.html">wasla</a> · <a href="privacy.html">Privacy Policy</a> · <a href="privacy.html#ar" lang="ar">سياسة الخصوصية</a> · <a href="mailto:madmounegy@gmail.com"><bdi dir="ltr">madmounegy@gmail.com</bdi></a></p>
+<p>This website uses no cookies, scripts or trackers. Its web host may keep standard access logs.<br><span lang="ar" dir="rtl">هذا الموقع لا يستخدم ملفات تعريف ارتباط ولا أكوادًا ولا أدوات تتبع. قد يحتفظ مستضيف الموقع بسجلات الزيارة المعتادة.</span></p>
+</footer>
+</body>
+</html>
